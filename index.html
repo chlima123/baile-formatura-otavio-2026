@@ -9,6 +9,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600&family=Lora:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+JP:wght@400&text=%E4%B8%80%E6%9C%9F%E4%B8%80%E4%BC%9A&display=swap" rel="stylesheet">
 <style>
   :root{
     --navy:#0A2F5D; --petrol:#1F5E8C; --red:#C62828; --silver:#B9BDC1;
@@ -104,6 +105,26 @@
   .btn.solid{background:var(--navy); color:#fff}
   .btn:active{transform:translateY(1px)}
   .btn svg{width:14px; height:14px; flex:0 0 auto}
+
+  /* ───── ichigo ichie ───── */
+  .ichigo{
+    text-align:center; padding:42px 0 36px; margin:34px 0 2px;
+    border-top:1px solid var(--rule); border-bottom:1px solid var(--rule);
+  }
+  .ichigo h2{
+    margin:0; font-weight:400; color:var(--navy); line-height:1.25;
+    font-family:'Noto Serif JP',"Hiragino Mincho ProN","Yu Mincho","Songti SC",serif;
+    font-size:clamp(30px,8.6vw,42px); letter-spacing:.13em;
+  }
+  .ichigo .romaji{
+    font-family:'Cinzel',Georgia,serif; font-size:9.5px; letter-spacing:.27em;
+    text-transform:uppercase; color:var(--petrol); margin:13px 0 0;
+  }
+  .ichigo .trans{font-style:italic; font-size:16.5px; color:var(--navy); margin:13px 0 0}
+  .ichigo .rule{width:24px; height:1px; background:var(--red); margin:17px auto 0}
+  .ichigo .msg{max-width:480px; margin:16px auto 0; font-size:13.6px; color:#566575; line-height:1.74}
+  .ichigo .msg p{margin:0}
+  .ichigo .msg p + p{margin-top:9px}
 
   /* ───── seções ───── */
   section{padding:30px 0 4px; scroll-margin-top:52px}
@@ -265,6 +286,18 @@
 </header>
 
 <main class="wrap">
+
+  <section class="ichigo" aria-labelledby="ichigo-title">
+    <h2 id="ichigo-title" lang="ja">一期一会</h2>
+    <p class="romaji" lang="ja-Latn">Ichigo ichie</p>
+    <p class="trans">Um encontro. Uma vez na vida.</p>
+    <div class="rule"></div>
+    <div class="msg">
+      <p>A vida é feita de encontros irrepetíveis.</p>
+      <p>Hoje, nossos caminhos se encontram para celebrar uma conquista, honrar os laços que nos unem e acolher a beleza de um novo começo.</p>
+      <p>Que este instante seja vivido por inteiro e guardado com gratidão.</p>
+    </div>
+  </section>
 
   <section id="local">
     <div class="sec-head"><span class="n">01</span><h2>Local</h2><span class="line"></span></div>
