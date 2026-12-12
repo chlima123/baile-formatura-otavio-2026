@@ -344,8 +344,10 @@
       <div class="btns" style="margin-top:16px">
         <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Centro+de+Conven%C3%A7%C3%B5es+de+Pernambuco+Olinda" target="_blank" rel="noopener">Google Maps</a>
         <a class="btn" href="https://waze.com/ul?q=Centro%20de%20Conven%C3%A7%C3%B5es%20de%20Pernambuco%20Olinda&navigate=yes" target="_blank" rel="noopener">Waze</a>
-        <button class="btn" type="button" id="ics" style="grid-column:1/-1">Adicionar ao calendário</button>
+        <a class="btn solid" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Baile%20de%20Formatura%20%E2%80%94%20Ot%C3%A1vio%20Lima%20%28Col%C3%A9gio%20Cognitivo%29&amp;dates=20261218T000000Z/20261218T080000Z&amp;ctz=America/Recife&amp;location=CECON%20%E2%80%94%20Centro%20de%20Conven%C3%A7%C3%B5es%20de%20Pernambuco%2C%20Complexo%20de%20Salgadinho%2C%20Olinda%20-%20PE&amp;details=21h%20%C3%A0s%2005h.%20Entrada%20pelo%20T%C3%BAnel%20de%20Entrada.%20Buffet%20Arc%C3%A1dia%2C%2021h%20%C3%A0s%2005h.%0AMesa%2093%20%E2%80%94%20ilha%20azul%20das%20mesas%2087%20a%20102.%0AMapa%20e%20trajeto%3A%20https%3A//chlima123.github.io/baile-formatura-otavio-2026/%23mapa" target="_blank" rel="noopener">Google Agenda</a>
+        <a class="btn" href="baile-formatura-otavio-2026.ics" type="text/calendar" download>Baixar .ics</a>
       </div>
+      <p class="tiny" style="margin-top:9px">O arquivo <b style="font-weight:500">.ics</b> abre no Calendário do iPhone, no Outlook e no Google Agenda.</p>
     </div>
   </section>
 
@@ -482,22 +484,6 @@
       m.textContent=pad(Math.floor(diff%36e5/6e4));
     }
     tick(); setInterval(tick,20000);
-  })();
-  (function(){
-    var b=document.getElementById('ics'); if(!b) return;
-    b.addEventListener('click',function(){
-      var ics=['BEGIN:VCALENDAR','VERSION:2.0','PRODID:-//Formatura Otavio Lima//PT-BR','CALSCALE:GREGORIAN',
-        'BEGIN:VEVENT','UID:baile-cognitivo-2026-otavio@local','DTSTAMP:20261211T230000Z',
-        'DTSTART:20261218T000000Z','DTEND:20261218T080000Z',
-        'SUMMARY:Baile de Formatura - Otavio Lima (Colegio Cognitivo)',
-        'LOCATION:CECON - Centro de Convencoes de Pernambuco\\, Complexo de Salgadinho\\, Olinda - PE',
-        'DESCRIPTION:21h. Entrada pelo Tunel de Entrada. Buffet Arcadia 21h as 05h. Mesa 93.',
-        'END:VEVENT','END:VCALENDAR'].join('\r\n');
-      var a=document.createElement('a');
-      a.href='data:text/calendar;charset=utf-8,'+encodeURIComponent(ics);
-      a.download='baile-formatura-otavio-2026.ics';
-      document.body.appendChild(a); a.click(); a.remove();
-    });
   })();
   (function(){
     var lb=document.getElementById('lb');

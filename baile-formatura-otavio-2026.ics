@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Otavio Lima 2026//Baile de Formatura//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:baile-cognitivo-2026-otavio@fmt2026
+DTSTAMP:20261211T235900Z
+DTSTART:20261218T000000Z
+DTEND:20261218T080000Z
+SUMMARY:Baile de Formatura - Otavio Lima (Colegio Cognitivo)
+LOCATION:CECON - Centro de Convencoes de Pernambuco\, Salgadinho\, Olind
+ a - PE
+DESCRIPTION:21h as 05h. Entrada pelo Tunel de Entrada. Buffet Arcadia 21
+ h-05h. Mesa 93. Mapa: https://chlima123.github.io/baile-formatura-otavi
+ o-2026/#mapa
+URL:https://chlima123.github.io/baile-formatura-otavio-2026/
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+BEGIN:VALARM
+TRIGGER:-PT2H
+ACTION:DISPLAY
+DESCRIPTION:Baile de Formatura do Otavio - 21h no CECON
+END:VALARM
+END:VEVENT
+END:VCALENDAR
